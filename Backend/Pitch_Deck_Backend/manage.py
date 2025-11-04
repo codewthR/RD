@@ -3,7 +3,7 @@
 import os
 import sys
 
-
+#main functionn
 def main():
     """Run administrative tasks."""
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Pitch_Deck_Backend.settings')
